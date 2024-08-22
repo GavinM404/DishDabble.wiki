@@ -1,4 +1,4 @@
-![schema](https://ibb.co/YLvw38d)
+<a href="https://ibb.co/YLvw38d"><img src="https://i.ibb.co/DR3TtkM/Dish-Dabble.jpg" alt="Dish-Dabble" border="0"></a>
 ### Recipes
 - **GET /api/recipes/**  ![](https://ibb.co/YLvw38d)Returns the information for all recipes.
 
