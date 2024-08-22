@@ -1,3 +1,4 @@
+![schema](https://ibb.co/YLvw38d)
 ### Recipes
 - **GET /api/recipes/**  ![](https://ibb.co/YLvw38d)Returns the information for all recipes.
 
