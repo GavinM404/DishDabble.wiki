@@ -12,5 +12,5 @@
 ***
 * Logged-in users can create, update, and delete shopping lists based on selected meals
 
-## 4. Ingredients
-* Logged-in users can create, view, update, and delete ingredients
+## 4. Reviews
+* Logged-in users can create, view, update, and delete their reviews
